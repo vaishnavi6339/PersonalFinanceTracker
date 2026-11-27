@@ -1,0 +1,17 @@
+# Compiled files
+*.class
+out/
+bin/
+
+# Files exported while using the app (a sample is kept in sample-output/)
+exports/
+
+# Temporary file used while saving
+data/*.tmp
+
+# IDE and OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

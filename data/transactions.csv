@@ -1,0 +1,45 @@
+id,date,type,category,amount,remarks
+1,2026-09-01,INCOME,Salary,52000.00,September salary
+2,2026-09-02,EXPENSE,Rent,14000.00,Monthly house rent
+3,2026-09-03,EXPENSE,Food,2350.50,"Groceries, vegetables and milk"
+4,2026-09-05,EXPENSE,Transport,1200.00,Metro card recharge
+5,2026-09-07,EXPENSE,Bills & Utilities,1845.75,Electricity bill
+6,2026-09-09,EXPENSE,Entertainment,650.00,Movie with friends
+7,2026-09-12,INCOME,Freelance,7500.00,Website design project
+8,2026-09-14,EXPENSE,Shopping,3299.00,New shoes
+9,2026-09-16,EXPENSE,Food,1180.25,Dinner at restaurant
+10,2026-09-19,EXPENSE,Health,850.00,Pharmacy
+11,2026-09-22,EXPENSE,Education,1999.00,Online Java course
+12,2026-09-25,EXPENSE,Bills & Utilities,599.00,Mobile and internet
+13,2026-09-28,EXPENSE,Food,1620.40,Weekly groceries
+14,2026-10-01,INCOME,Salary,52000.00,October salary
+15,2026-10-02,EXPENSE,Rent,14000.00,Monthly house rent
+16,2026-10-04,EXPENSE,Food,2780.60,"Groceries, fruits and snacks"
+17,2026-10-06,EXPENSE,Transport,1450.00,Cab rides
+18,2026-10-08,EXPENSE,Bills & Utilities,1690.30,Electricity bill
+19,2026-10-10,INCOME,Gift,3000.00,Birthday gift from family
+20,2026-10-13,EXPENSE,Shopping,5499.00,Diwali clothes
+21,2026-10-15,EXPENSE,Entertainment,1200.00,Concert tickets
+22,2026-10-18,INCOME,Freelance,9200.00,Logo design for a client
+23,2026-10-20,EXPENSE,Food,980.00,Lunch with team
+24,2026-10-21,EXPENSE,Shopping,2150.00,Diwali sweets and gifts
+25,2026-10-24,EXPENSE,Health,1500.00,Doctor consultation
+26,2026-10-26,EXPENSE,Bills & Utilities,599.00,Mobile and internet
+27,2026-10-29,EXPENSE,Food,1735.80,Weekly groceries
+28,2026-11-01,INCOME,Salary,52000.00,November salary
+29,2026-11-02,EXPENSE,Rent,14000.00,Monthly house rent
+30,2026-11-03,EXPENSE,Food,2410.90,"Groceries, rice and dal"
+31,2026-11-05,EXPENSE,Transport,1300.00,Metro card recharge
+32,2026-11-07,EXPENSE,Bills & Utilities,1520.45,Electricity bill
+33,2026-11-09,INCOME,Investment,1250.00,Mutual fund dividend
+34,2026-11-11,EXPENSE,Education,2499.00,"Book: ""Effective Java"""
+35,2026-11-13,EXPENSE,Entertainment,799.00,Streaming subscription
+36,2026-11-15,INCOME,Freelance,6800.00,Mobile app UI project
+37,2026-11-17,EXPENSE,Food,1325.75,Dinner at restaurant
+38,2026-11-19,EXPENSE,Shopping,1899.00,Headphones
+39,2026-11-21,EXPENSE,Health,640.00,Pharmacy
+40,2026-11-23,EXPENSE,Bills & Utilities,599.00,Mobile and internet
+41,2026-11-25,EXPENSE,Food,1580.30,Weekly groceries
+42,2026-11-26,EXPENSE,Transport,450.00,Auto rides
+43,2026-11-27,EXPENSE,Food,250.00,
+44,2026-11-27,INCOME,Freelance,5000.00,

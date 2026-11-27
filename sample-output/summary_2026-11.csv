@@ -1,0 +1,37 @@
+﻿Personal Finance Tracker - Financial Summary
+Period,2026-11
+Generated on,2026-11-27
+
+Metric,Value
+Total Income (INR),60050.00
+Total Expenses (INR),29023.40
+Net Cash Flow (INR),31026.60
+Savings Rate (%),51.67
+Number of Transactions,15
+
+Category,Amount Spent (INR),Share of Expenses (%)
+Rent,14000.00,48.24
+Food,5316.95,18.32
+Education,2499.00,8.61
+Bills & Utilities,2119.45,7.30
+Shopping,1899.00,6.54
+Transport,1750.00,6.03
+Entertainment,799.00,2.75
+Health,640.00,2.21
+
+Date,Type,Category,Amount (INR),Remarks
+2026-11-26,Expense,Transport,450.00,Auto rides
+2026-11-25,Expense,Food,1580.30,Weekly groceries
+2026-11-23,Expense,Bills & Utilities,599.00,Mobile and internet
+2026-11-21,Expense,Health,640.00,Pharmacy
+2026-11-19,Expense,Shopping,1899.00,Headphones
+2026-11-17,Expense,Food,1325.75,Dinner at restaurant
+2026-11-15,Income,Freelance,6800.00,Mobile app UI project
+2026-11-13,Expense,Entertainment,799.00,Streaming subscription
+2026-11-11,Expense,Education,2499.00,"Book: ""Effective Java"""
+2026-11-09,Income,Investment,1250.00,Mutual fund dividend
+2026-11-07,Expense,Bills & Utilities,1520.45,Electricity bill
+2026-11-05,Expense,Transport,1300.00,Metro card recharge
+2026-11-03,Expense,Food,2410.90,"Groceries, rice and dal"
+2026-11-02,Expense,Rent,14000.00,Monthly house rent
+2026-11-01,Income,Salary,52000.00,November salary
