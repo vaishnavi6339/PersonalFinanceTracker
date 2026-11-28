@@ -183,8 +183,7 @@ java -cp out Main
 ![Monthly report](screenshots/monthly-report.png)
 
 ## Demo Video
-
-[Watch the demo](PASTE-YOUR-VIDEO-LINK-HERE)
+[Watch the demo](https://1drv.ms/v/c/7ccdc1e2e7b639fb/IQBzQZffHJeDS582HvovGreEAa-iY5E9Aq8U-fLkYNN7YPk?e=oYWhJ2)
 
 ## Author
 
